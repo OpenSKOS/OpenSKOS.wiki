@@ -15,7 +15,7 @@ To succesfully import SKOS structures into OpenSKOS, use the following XML templ
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <dc:title xml:lang="en">Title of your Scheme</dc:title>
     <dc:creator xml:lang="en">Name of the Creator of your Scheme</dc:creator>
-    <dc:description xml:lang="nl">Description of your Scheme...</dc:description>
+    <dc:description xml:lang="en">Description of your Scheme...</dc:description>
     <skos:hasTopConcept rdf:resource="http://example.com/scheme-name/1234567"/>
  </rdf:Description>
   <rdf:Description rdf:about="http://example.com/scheme-name/1234567">
