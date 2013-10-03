@@ -2,7 +2,14 @@ To succesfully import SKOS structures into OpenSKOS, use the following XML templ
 
 
 ```xml
-<rdf:RDF xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+<rdf:RDF 
+  xmlns:owl="http://www.w3.org/2002/07/owl#" 
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 
+  xmlns:dc="http://purl.org/dc/elements/1.1/" 
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+  xmlns:dcterms="http://purl.org/dc/terms/" 
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
   <owl:Ontology rdf:about=""/>
   <rdf:Description rdf:about="http://example.com/scheme-name">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
