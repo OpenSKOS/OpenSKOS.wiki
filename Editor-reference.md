@@ -1,6 +1,6 @@
 #### *Truncation*
 
-of the search term can be applied for both the Labels and the Notes using the standard Lucene wildcards '?' and '*'. Because the editor shows interim results, it is possible to start typing the first letters of the search term followed by a '*', after which a letter can be typed in each time. The search results are automatically refreshed, as usual with autocomplete functionality. For example: enter: 'mos *' and a whole list of Concepts that match is shown. Add a 'z': 'mosz *' and now only the list with Moszkoviczen remains.
+Truncation of the search term can be applied for both the Labels and the Notes using the standard Lucene wildcards '?' and '*'. Because the editor shows interim results, it is possible to start typing the first letters of the search term followed by a '*', after which a letter can be typed in each time. The search results are automatically refreshed, as usual with autocomplete functionality. For example: enter: 'mos *' and a whole list of Concepts that match is shown. Add a 'z': 'mosz *' and now only the list with Moszkoviczen remains.
 
 <table>
   <tr>
