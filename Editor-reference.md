@@ -1,1 +1,1 @@
-[More on the way the editor search bar handles truncation](https://github.com/OpenSKOS/OpenSKOS/wiki/Truncation)
+[Entering text in the search will follow these rules on truncation](https://github.com/OpenSKOS/OpenSKOS/wiki/Truncation)
