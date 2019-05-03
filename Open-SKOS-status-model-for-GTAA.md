@@ -1,0 +1,1 @@
+A description on the status model that is implemented in OpenSKOS for distributed thesaurus management can be found in the [documentation status model OpenSKOS](https://docs.google.com/document/d/1r9hWbMf5417G2IO9pd7Bmt2MuTNSyuvYG5eOkwq2PJ0/edit?usp=sharing)
